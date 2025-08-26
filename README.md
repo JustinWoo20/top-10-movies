@@ -30,41 +30,42 @@ Frontend: HTML, CSS, Bootstrap
 API: TMDb API
 
 ## 📂 Project Structure
-top-10-movies/
+```top-10-movies/
 │── images/           # Preview images
 │── static/           # CSS
 │── templates/        # Jinja2 HTML templates
 │── main.py           # Flask app entry point
 │── requirements.txt  # Project dependencies
 │── README.md         # Documentation
+```
 
 ⚙️ Setup & Installation
 
 Clone the repository:
-
+```
 git clone https://github.com/JustinWoo20/top-10-movies.git
 cd top-10-movies
-
+```
 
 Create a virtual environment and activate it:
-
+```
 python -m venv venv
 source venv/bin/activate   # Mac/Linux
 venv\Scripts\activate      # Windows
-
+```
 
 Install requirements:
-
+```
 pip install -r requirements.txt
-
+```
 
 Create a .env file and add your keys:
-
+```
 FLASK_APP=main.py
 FLASK_ENV=development
 SECRET_KEY=your_secret_key_here
 TMDB_API_KEY=your_api_key_here
-
+```
 
 Run the application:
 
